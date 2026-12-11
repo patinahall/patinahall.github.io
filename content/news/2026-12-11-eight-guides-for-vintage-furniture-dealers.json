@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "slug": "eight-guides-for-vintage-furniture-dealers",
+  "title": "Eight new Guides help vintage dealers show the details that matter",
+  "description": "New illustrated Guides help independent furniture shops record useful measurements, photograph repairs and describe details collectors often ask about.",
+  "publishedAt": "2026-12-11",
+  "label": "New Guides",
+  "sections": [
+    {
+      "paragraphs": [
+        "When a collector asks whether their wheelchair will fit under a vintage table, the overall height is only a starting point. Eight new illustrated Guides help independent furniture dealers show the measurements, repairs and marks collectors need to see before deciding on a piece."
+      ]
+    },
+    {
+      "heading": "Show what the collector needs to see",
+      "paragraphs": [
+        "One Guide shows where to measure under a table. Another looks at the usable opening of a cabinet with the doors in place. The series also covers photographing a crack beside an old weld, showing a replacement pull on a tambour door and describing a piece when museum records give different dates."
+      ]
+    }
+  ],
+  "callToAction": {
+    "label": "Read the Guide to measuring under a table",
+    "href": "https://patinahall.com/guides/measuring-knee-clearance-under-a-vintage-table"
+  },
+  "relatedLinks": [
+    {
+      "label": "Measure the usable opening of a cabinet",
+      "href": "https://patinahall.com/guides/measuring-the-clear-opening-of-a-cabinet"
+    },
+    {
+      "label": "Show a crack beside an old weld",
+      "href": "https://patinahall.com/guides/documenting-a-cracked-weld-on-furniture"
+    }
+  ]
+}
