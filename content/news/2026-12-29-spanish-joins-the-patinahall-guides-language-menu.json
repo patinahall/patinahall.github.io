@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "slug": "spanish-joins-the-patinahall-guides-language-menu",
+  "title": "PatinaHall adds Spanish to the Guides language menu",
+  "description": "Collectors can now choose Español alongside English, Dutch, German, French and Danish in the Guides menu. The Furniture Library also offers the Spanish option.",
+  "label": "Languages",
+  "sections": [
+    {
+      "paragraphs": [
+        "Is that woven chair seat worth repairing? Collectors who prefer to research a purchase in Spanish can now choose Español from the language menu at the top of PatinaHall Guides.",
+        "Until this week, the menu offered English, Dutch, German, French and Danish. Spanish now sits alongside them, and readers following a piece from practical buying advice into its design history can find the same language option in the Furniture Library."
+      ]
+    }
+  ],
+  "callToAction": {
+    "label": "Choose a Guides language",
+    "href": "https://patinahall.com/guides"
+  },
+  "relatedLinks": [
+    {
+      "label": "Explore the Furniture Library",
+      "href": "https://patinahall.com/furniture-library"
+    }
+  ],
+  "publishedAt": "2026-12-29"
+}
