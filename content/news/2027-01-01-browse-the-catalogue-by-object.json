@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "slug": "browse-the-catalogue-by-object",
+  "title": "PatinaHall adds direct routes to sofas, lounge chairs and mirrors in the catalogue",
+  "description": "A new row of category links lets collectors choose what to browse before reaching the available pieces. The site map has also expanded its object categories.",
+  "label": "Catalogue navigation",
+  "sections": [
+    {
+      "paragraphs": [
+        "Looking for a lounge chair? You can now go straight to lounge chairs from the PatinaHall catalogue. A new row of links above the available pieces gives dining chairs and lounge chairs separate starting points, alongside categories including sofas, art and mirrors.",
+        "Previously, the catalogue introduction led straight into the available pieces. Collectors who already know what they want can now choose a category first. The site map has also added dedicated routes to art, lounge chairs and sofas."
+      ]
+    }
+  ],
+  "callToAction": {
+    "label": "Browse the catalogue by object",
+    "href": "https://patinahall.com/catalog"
+  },
+  "relatedLinks": [
+    {
+      "label": "Explore the site map",
+      "href": "https://patinahall.com/sitemap"
+    }
+  ],
+  "publishedAt": "2027-01-01"
+}
